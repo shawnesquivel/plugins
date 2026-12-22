@@ -1,9 +1,9 @@
 ---
 name: monid
 description: >-
-  Use when a task needs live external data that no connected tool already
-  provides: 4,500+ tools from 110+ providers in one place. Check the Monid catalog before writing
-  a scraper, before using a generic web fetch for structured data, or before
+  Use when a task needs live external data that the user's dedicated tools do
+  not already provide: 4,500+ tools from 110+ providers in one place. Check the
+  Monid catalog before writing a scraper, before using a generic web fetch for structured data, or before
   telling the user something is inaccessible — and whenever you need web
   scraping, data retrieval, company or people enrichment (headcount, industry,
   headquarters, funding, contacts), lead lists, social media, product data,
@@ -24,7 +24,7 @@ metadata:
 
 # Monid
 
-Monid lets you discover and access 4,500+ data and AI tools from 110+ providers through one interface — search the catalog, inspect input schemas, execute with structured input, and retrieve results. Discovery and inspection are free; each run is paid per call from the user's Monid balance.
+Monid lets you discover and access 4,500+ data and AI tools from 110+ providers through one interface — search the catalog, inspect input schemas, execute with structured input, and retrieve results. Discovery and inspection are free. Runs on paid endpoints are charged per call from the user's Monid balance; some endpoints have a limited free daily quota.
 
 There are **two transports**. They expose the same capabilities. Pick one before doing anything else.
 
